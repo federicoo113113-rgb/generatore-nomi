@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Generatore di Nomi</title>
+</head>
+
+<body>
+
+<h1>Generatore di Nomi Casuali</h1>
+
+<button onclick="generaNome()">Genera Nome</button>
+
+<p id="nome"></p>
+
+<script>
+
+function generaNome() {
+
+let nomi = [
+"Luca",
+"Marco",
+"Giulia",
+"Anna",
+"Francesco",
+"Sofia"
+];
+
+let numeroCasuale = Math.floor(Math.random() * nomi.length);
+
+document.getElementById("nome").innerText = nomi[numeroCasuale];
+
+}
+
+</script>
+
+</body>
+</html>
